@@ -8,7 +8,7 @@ export default function Header() {
       <div className={css.wrapper}>
         <Link href="/">
           <Image
-            src="/Logo.svg"
+            src="/logo.svg"
             alt="TravelTrucks"
             width={136}
             height={16}

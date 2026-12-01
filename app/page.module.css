@@ -41,3 +41,6 @@
     color: #fff;
     margin-right: auto;
 }
+.button:hover {
+    background-color: #6d7b75;
+}
