@@ -6,7 +6,7 @@ export default function Home() {
   return (
     <section className={css.container}>
       <Image
-        src="/homeBackground.jpg"
+        src="/homeBackground.webp"
         alt=""
         fill
         priority
