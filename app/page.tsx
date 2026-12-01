@@ -12,7 +12,7 @@ export default function Home() {
         priority
         sizes="100vw"
         className={css.backgroundImage}
-      ></Image>
+      />
       <div className={css.wrapper}>
         <div className={css.innerWrapper}>
             <h1 className={css.h1}>Campers of your dreams</h1>

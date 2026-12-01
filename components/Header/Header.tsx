@@ -13,7 +13,7 @@ export default function Header() {
             width={136}
             height={16}
             priority
-          ></Image>
+          />
         </Link>
         <div className={css.nav}>
         <nav>
