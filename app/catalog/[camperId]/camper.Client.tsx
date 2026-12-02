@@ -7,8 +7,8 @@ import { useQuery } from "@tanstack/react-query";
 import { useParams } from "next/navigation";
 
 export default function CamperClient() {
-  const params = useParams<{ id: string }>();
-  const id = params.id;
+  const params = useParams<{ camperId: string }>();
+  const id = params.camperId;
 
   const { data: camper, isLoading } = useQuery({
     queryKey: ["singleCamper", id],
