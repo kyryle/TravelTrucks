@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   title: "TravelTrucks",
   description: "rent a camper truck",
   icons: {
-    icon: "/public/camper-truck.ico"
+    icon: "/camper-truck.ico"
   }
 };
 

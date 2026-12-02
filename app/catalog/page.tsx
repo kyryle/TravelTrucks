@@ -22,8 +22,6 @@ export default function CatalogPage() {
   };
 
   const handleReset = () => {
-    console.log(filterFormValues);
-    console.log(appliedFilters);
     setAppliedFilters(initialFilters);
     setFilterFormValues(initialFilters);
   };

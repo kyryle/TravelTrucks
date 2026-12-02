@@ -61,12 +61,6 @@
     border: 1px solid #6d7b75;
     cursor: pointer;
 }
-.h2 {
-    font-weight: 600;
-    font-size: 20px;
-    line-height: 1.2;
-    color: #101828;
-}
 .inputWrapper {
     display: flex;
     flex-direction: column;

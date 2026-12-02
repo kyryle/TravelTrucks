@@ -1,0 +1,104 @@
+.container {
+    display: flex;
+    padding: 28px 64px;
+}
+
+.wrapper {
+    display: flex;
+    flex-direction: row;
+}
+.innerWrapper {
+    display: flex;
+    gap: 24px;
+}
+.outerWrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+.borderWrapper {
+    background: #f7f7f7; 
+    border-radius: 20px;
+    padding: 24px;
+}
+.catalogOuterWrapper {
+    flex: 1;
+    min-width: 0;
+}
+.specsWrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.specWrapper {
+    display: flex;
+    justify-content: space-between;
+}
+.nameAndPrice {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+}
+
+.ratingAndLocation {
+    display: flex;
+    flex-direction: row;
+    gap: 16px;
+    line-height: 1.5;
+    margin-top: 8px;
+    margin-bottom: 16px;
+}
+
+.specs {
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+    margin-bottom: 32px;
+}
+
+.spec {
+    border-radius: 100px;
+    padding: 12px 18px;
+    background: #f2f4f7;
+    mix-blend-mode: multiply;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.catalogP {
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 1.33333;
+}
+
+.description {
+    line-height: 1.5;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    color: #475467;
+    margin-top: 24px;
+}
+.vehicleWrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+.mainImage {
+    border-radius: 17px;
+}
+.smallImage {
+    border-radius: 16px;
+}
+.ul {
+    display: flex;
+    flex-direction: row;
+    gap: 32px;
+    list-style-type: none;
+    margin-top: 27px;
+}
+.svgGap {
+    display: flex;
+    gap: 4px;
+    align-items: center;
+}

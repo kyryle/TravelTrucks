@@ -42,7 +42,6 @@ export default function Catalog({ filters }: CatalogProps) {
         return undefined;
       },
     });
-  console.log(data?.pages);
 
   if (isLoading) {
     return <p>Campers are loading...</p>;
@@ -140,6 +139,8 @@ export default function Catalog({ filters }: CatalogProps) {
                 <Link
                   href={`/catalog/${camper.id}`}
                   className={css.showMoreButton}
+                  target="_blank"
+                  rel="noopener noreferrer"
                 >
                   Show more
                 </Link>
